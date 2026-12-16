@@ -1,6 +1,7 @@
-1 | **Character** | **Name** | **Common Use** | **Unicode** |
-2 |--------------|--------------|-------------|-------------|
-3 | **`I`** | Latin Capital Letter I | Often used as a substitute for Roman numeral `I` | `U+0049` |
-6 | **`l`** | Latin Small Letter L | `-` | `U+006C` |
-4 | **`|`** | Vertical Line (Pipe) | For Programming, command-line pipelines, and Markdown tables | `U+007C` |
-5 | **`Ⅰ`** | Roman Numeral One | Dedicated Unicode symbol for the Roman numeral 1 | `U+2160` |
+| **#** | **Character** | **Name** | **Common Use** | **Unicode** |
+|---|---|---|---|---|
+| 1 | **`I`** | Latin Capital Letter I | Often used as a substitute for Roman numeral `I` | `U+0049` |
+| 2 | **`l`** | Latin Small Letter L | Often confused with `I` and `\|` | `U+006C` |
+| 3 | **`\|`** | Vertical Line (Pipe) | Programming, command-line pipelines, and Markdown tables | `U+007C` |
+| 4 | **`Ⅰ`** | Roman Numeral One | Dedicated Unicode symbol for the Roman numeral 1 | `U+2160` |
+| 5 | **`1`** | Digit One | Standard Arabic numeral 1 | `U+0031` |
